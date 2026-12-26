@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+.root-enter-from {
+  opacity: 0;
+  transform: translateX(100px);
+}
+
+.root-enter-active {
+  transition: all 0.5s ease;
+}
+
+.root-enter-to {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.root-leave-from {
+  opacity: 1;
+}
+
+.root-leave-ative {
+  transition: opacity 0.5s ease;
+}
+
+.root-leave-to {
+  opacity: 0;
+}
